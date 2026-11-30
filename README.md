@@ -19,19 +19,6 @@ Les binaires sont autonomes : raylib y est embarqué (purego, sans CGO), les jou
 
 Sinon, un joueur peut cliquer **Lancer le serveur ici** dans le menu.
 
-**Serveur avec Docker** (le serveur seul, sans fenêtre ni raylib) :
-
-```bash
-docker build -t roulette-server .
-docker run -d --name roulette --restart unless-stopped -p 7777:7777 roulette-server
-docker logs -f roulette      # adresse et port d'écoute
-docker stop roulette
-```
-
-Pour un autre port : `docker run -d -p 9000:9000 roulette-server -port 9000`. Le port TCP doit être ouvert sur le pare-feu / la box. Les joueurs se connectent à `ip-de-la-machine:7777`.
-
-**Prérequis côté joueurs** : sous Linux, raylib est chargé au lancement de la fenêtre (`libraylib.so.6.2.0`, paquet `raylib` de la distribution). Sous Windows, il faut `raylib.dll` à côté de `roulette.exe`.
-
 **Serveur avec Docker** (le serveur seul, sans fenêtre) :
 
 ```bash
