@@ -1,0 +1,7 @@
+.git
+roulette
+roulette.exe
+*.png
+*.log
+Dockerfile
+.dockerignore

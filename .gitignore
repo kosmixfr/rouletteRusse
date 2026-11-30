@@ -1,0 +1,16 @@
+# binaires
+/roulette
+/roulette.exe
+*.exe
+*.test
+*.out
+
+# captures et logs des tests
+*.png
+*.log
+
+# éditeurs / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
